@@ -1,0 +1,19 @@
+.build/
+dist/
+.DS_Store
+
+# Local workbench, IDE and automation state
+/.codex/
+/.swiftpm/
+xcuserdata/
+*.xcuserstate
+
+# Local configuration and signing credentials
+.env
+.env.*
+!.env.example
+*.p12
+*.p8
+*.key
+*.pem
+*.provisionprofile
